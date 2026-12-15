@@ -13,7 +13,7 @@ Pile Poil est un réveil intelligent pour les transports d'Île-de-France. Cette
 ## 1. Éditeur
 
 Bertrand Dackey
-27 avenue du 8 mai
+27 avenue du 8 mai 1945, 95400 Villiers-le-Bel
 Contact : bertrandackey@gmail.com
 
 ## 2. Données stockées uniquement sur votre appareil
